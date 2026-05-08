@@ -14,13 +14,22 @@ export const Colors = {
     backgroundElement: '#F0F0F3',
     backgroundSelected: '#E0E1E6',
     textSecondary: '#60646C',
+    primary: '#F97316', // Orange 500
+    accent: '#FCD34D', // Amber 300
+    glassBackground: 'rgba(255, 255, 255, 0.7)',
+    glassBorder: 'rgba(255, 255, 255, 0.5)',
   },
   dark: {
     text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    background: '#1A0F00', // Very dark orange/brown
+    backgroundElement: '#2A1A05', // Darker brown element
+    backgroundSelected: '#3E270A',
+    textSecondary: '#FDBA74', // Orange 300
+    primary: '#F97316', // Bright Orange
+    accent: '#FCD34D', // Bright Amber
+    glassBackground: 'rgba(255, 255, 255, 0.05)',
+    glassBorder: 'rgba(255, 255, 255, 0.1)',
+    card: 'rgba(42, 26, 5, 0.6)', // Subtle warm card
   },
 } as const;
 
